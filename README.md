@@ -53,7 +53,7 @@
 
 ### Android
 
-1. 在 [Release android-v1.0.2](https://github.com/hyxsbcjg/NUEDC-2026-H-Rolling-Ball-Control-System/releases/tag/android-v1.0.2) 下载 APK 和校验文件。
+1. 在 [Release android-v1.0.2](https://github.com/ByKite/NUEDC-2026-H-Rolling-Ball-Control-System/releases/tag/android-v1.0.2) 下载 APK 和校验文件。
 2. 推荐现代手机安装 `K230Camera-v1.0.2-arm64-v8a-debug.apk`；需要多 ABI 时使用 universal 版本。
 3. 手机连接 K230 热点并保持“无互联网”连接。
 4. 打开“K230 图传录像”，显示“预览正常”后再开始录像。
